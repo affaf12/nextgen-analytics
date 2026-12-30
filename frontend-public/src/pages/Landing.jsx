@@ -5,12 +5,12 @@ import FAQAccordion from '../components/FAQAccordion.jsx'
 const Hero3D = lazy(() => import('../components/Hero3D.jsx'))
 
 const SERVICES = [
-  {t:"Lead Gen System", d:"Google Maps scraper - 70% hot leads, 60 leads in 2.8 minutes", s:"FastAPI + Playwright"},
-  {t:"Social Media AI", d:"Auto post, AI caption, scheduler", s:"FastAPI + React"},
-  {t:"Power BI Dashboards", d:"Sales, HR and Inventory dashboards - built from your existing data", s:"Power BI + SQL"},
-  {t:"Delivery Chatbot", d:"Query your data in natural language", s:"Streamlit + Transformers"},
-  {t:"ATS Resume Scorer", d:"JD match, keyword extraction", s:"Python + NLP"},
-  {t:"Custom SaaS", d:"A SaaS solution for any client problem", s:"FastAPI + React + Postgres"},
+  {t:"Power BI Dashboard Development", d:"Custom interactive Power BI reports and executive dashboards for sales, finance, HR, operations, and eCommerce.", s:"Power BI + DAX + SQL"},
+  {t:"SQL & Database Modeling", d:"Relational schema design, SQL query optimization, data warehousing foundations, and analytical tables.", s:"SQL + Data Warehousing"},
+  {t:"DAX Measures & KPI Engineering", d:"Dynamic KPIs, time-intelligence calculations, and performance-tuned DAX models.", s:"Power BI + DAX"},
+  {t:"Power Query & ETL Automation", d:"Automated data cleaning, transformation, and refresh pipelines across Excel, SQL, and cloud sources.", s:"Power Query + ETL"},
+  {t:"Business Intelligence Consulting", d:"Reporting audits, metric governance, and BI roadmaps for SMEs, startups, and growing teams.", s:"BI Strategy + Governance"},
+  {t:"Custom SaaS & AI Systems", d:"FastAPI + React + AI powered systems for lead gen, social media automation, chatbots, and CRMs.", s:"FastAPI + React + Postgres"},
 ]
 
 const LIVE_PROJECTS = [
@@ -54,6 +54,7 @@ const FAQS = [
   { q: "Do I get the source code, or is it only a hosted service?", a: "You get the full source code and it's yours. No vendor lock-in." },
   { q: "Can I have my existing dashboards or systems modified?", a: "Absolutely - improving or fixing existing Power BI dashboards, scripts or systems is a common request. Just describe it in Submit Your Problem." },
   { q: "Is support included after delivery?", a: "Yes - bug fixes and small tweaks are covered after delivery. Larger changes count as new scope." },
+  { q: "Where is NextGen Analytics located?", a: "Our office is at L914 Shah Latif Town, Sector 20 B, Karachi 74000, Pakistan. You can call or WhatsApp us at +92 304 2365964. We serve clients in Karachi, across Pakistan, and worldwide." },
 ]
 
 function SectionHeading({ eyebrow, title, subtitle }){
@@ -74,9 +75,9 @@ export default function Landing(){
       <div className="max-w-6xl mx-auto px-10 pt-20 pb-16">
         <div className="grid lg:grid-cols-2 gap-10 items-center">
           <div>
-            <div className="inline-flex px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs mb-6">FastAPI + React + Power BI • Agency OS v1.0</div>
-            <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">We build AI-powered systems that solve real business problems</h1>
-            <p className="text-slate-400 text-xl max-w-xl mb-10">We listen to your problem, then build the best solution with FastAPI + React + AI and deliver it fast. CRM + ERP + Delivery - all in one system.</p>
+            <div className="inline-flex px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs mb-6">Power BI • SQL • DAX • AI Automation • Karachi & Worldwide</div>
+            <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">We turn messy data into profit-driving dashboards and AI systems</h1>
+            <p className="text-slate-400 text-xl max-w-xl mb-10">NextGen Analytics builds custom Power BI dashboards, SQL models, DAX KPIs, and AI automation for SMEs, startups, and growing teams. Led by Muhammad Affaf in Karachi.</p>
             <div className="flex flex-wrap gap-4">
               <a href="/portal" className="px-8 py-4 bg-indigo-600 rounded-xl font-bold">Submit Your Problem →</a>
               <a href="#projects" className="px-8 py-4 bg-slate-800 rounded-xl border border-slate-700">View Our Work</a>
@@ -95,10 +96,10 @@ export default function Landing(){
       {/* Services */}
       <div className="max-w-6xl mx-auto px-10 py-20">
         <SectionReveal>
-          <SectionHeading eyebrow="Services" title="What we build" subtitle="Systems built to solve one specific problem well, not generic templates." />
+          <SectionHeading eyebrow="Services" title="What we build" subtitle="Power BI, SQL, DAX, and AI systems built to solve real business problems." />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map(c=>(
-              <div key={c.t} className="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+              <div key={c.t} className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
                 <div className="text-xs text-indigo-400 mb-2">{c.s}</div>
                 <h3 className="font-bold text-lg mb-2">{c.t}</h3>
                 <p className="text-slate-400 text-sm">{c.d}</p>
@@ -172,6 +173,37 @@ export default function Landing(){
           <SectionReveal>
             <SectionHeading eyebrow="FAQ" title="Frequently asked questions" />
             <FAQAccordion items={FAQS} />
+          </SectionReveal>
+        </div>
+      </div>
+
+      {/* 🗺️ Google Map / Location Section (UPGRADED) */}
+      <div className="border-t border-slate-800">
+        <div className="max-w-6xl mx-auto px-10 py-20">
+          <SectionReveal>
+            <SectionHeading eyebrow="Visit Us" title="NextGen Analytics — Karachi Office" subtitle="Based in Shah Latif Town, Karachi. Serving clients across Pakistan and worldwide." />
+            <div className="overflow-hidden rounded-2xl border border-slate-800 shadow-xl">
+              <iframe
+                title="NextGen Analytics - Shah Latif Town, Karachi"
+                src="https://maps.google.com/maps?q=24.8497601,67.2765016&z=15&output=embed"
+                width="100%"
+                height="400"
+                style={{ border: 0, display: "block" }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-3 mt-4 text-sm text-slate-400">
+              <p>L914 Shah Latif Town, Sector 20 B, Karachi 74000 · <a href="tel:+923042365964" className="text-indigo-400 hover:underline">+92 304 2365964</a></p>
+              <a
+                href="https://maps.google.com/maps?cid=4524977598974154873"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-indigo-400 hover:text-indigo-300 underline underline-offset-4"
+              >
+                Open on Google Maps →
+              </a>
+            </div>
           </SectionReveal>
         </div>
       </div>
