@@ -159,7 +159,7 @@ export default function Landing(){
         </div>
       </div>
 
-      {/* 🗺️ Location / Map Section (100% WORKING OPENSTREETMAP EMBED) */}
+      {/* 🗺️ Location / Map Section (REAL OFFICIAL GOOGLE MAPS EMBED) */}
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
@@ -167,11 +167,13 @@ export default function Landing(){
             <div className="overflow-hidden rounded-2xl border border-slate-800 shadow-xl">
               <iframe
                 title="NextGen Analytics - Shah Latif Town, Karachi"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=67.2665%2C24.8398%2C67.2865%2C24.8598&layer=mapnik&marker=24.8497601%2C67.2765016"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3620.412277233816!2d67.27392667436425!3d24.8497649456872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33d6cf8ed8e63%3A0x3ecbf326e3745879!2sNextGen%20Analytics!5e0!3m2!1sen!2s!4v1798710549801!5m2!1sen!2s"
                 width="100%"
                 height="400"
                 style={{ border: 0, display: "block" }}
+                allowFullScreen
                 loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
               />
             </div>
             <div className="flex flex-wrap items-center justify-between gap-3 mt-4 text-sm text-slate-400">
