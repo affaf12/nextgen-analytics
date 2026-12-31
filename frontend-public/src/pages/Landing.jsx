@@ -84,7 +84,12 @@ export default function Landing(){
         <div className="grid lg:grid-cols-2 gap-10 items-center">
           <div>
             <div className="inline-flex px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs mb-6">Power BI • SQL • DAX • AI Automation • Karachi & Worldwide</div>
-            <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">We turn messy data into profit-driving dashboards and AI systems</h1>
+            
+            {/* 1. H1 UPDATED WITH MAIN KEYWORD */}
+            <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">
+              NextGen Analytics - Power BI Dashboards for Timely Insights
+            </h1>
+            
             <p className="text-slate-400 text-xl max-w-xl mb-6">NextGen Analytics builds custom Power BI dashboards, SQL models, DAX KPIs, and AI automation for SMEs, startups, and growing teams worldwide. Led by Muhammad Affaf in Karachi, Pakistan.</p>
             <p className="text-slate-400 text-base max-w-xl mb-10">Stop relying on slow, outdated Excel spreadsheets and disconnected reports. We transform raw business data into interactive business intelligence systems that expose hidden costs, track key performance indicators, and automate repetitive workflows so you can make faster, smarter decisions.</p>
             <div className="flex flex-wrap gap-4">
@@ -101,6 +106,26 @@ export default function Landing(){
       </div>
 
       <TechMarquee />
+
+      {/* 2. NEW ABOUT SECTION FOR SEMRUSH KEYWORDS */}
+      <div className="border-t border-slate-800">
+        <div className="max-w-6xl mx-auto px-10 py-16">
+          <SectionReveal>
+            <SectionHeading eyebrow="About" title="About NextGen Analytics" />
+            <div className="space-y-4 text-slate-300 text-base leading-relaxed max-w-4xl">
+              <p>
+                NextGen Analytics helps businesses in Pakistan and worldwide turn raw data into timely insights with clear Power BI dashboards.
+              </p>
+              <p>
+                Our data analytics services include Power BI dashboard development, SQL and database modeling, DAX measures, and Power Query automation. At NextGen Analytics, we focus on simple reports that owners can understand in 2 minutes and use to take decisions.
+              </p>
+              <p>
+                If you need sales, stock, or finance reports, we build custom dashboards that show daily profit, top products, and pending payments in one view.
+              </p>
+            </div>
+          </SectionReveal>
+        </div>
+      </div>
 
       {/* Services */}
       <div className="max-w-6xl mx-auto px-10 py-20">
