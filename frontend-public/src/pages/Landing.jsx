@@ -5,41 +5,65 @@ import FAQAccordion from '../components/FAQAccordion.jsx'
 const Hero3D = lazy(() => import('../components/Hero3D.jsx'))
 
 const SERVICES = [
-  {t:"Power BI Dashboard Development", d:"Custom interactive Power BI reports and executive dashboards for sales, finance, HR, operations, and eCommerce.", s:"Power BI + DAX + SQL"},
-  {t:"SQL & Database Modeling", d:"Relational schema design, SQL query optimization, data warehousing foundations, and analytical tables.", s:"SQL + Data Warehousing"},
-  {t:"DAX Measures & KPI Engineering", d:"Dynamic KPIs, time-intelligence calculations, and performance-tuned DAX models.", s:"Power BI + DAX"},
-  {t:"Power Query & ETL Automation", d:"Automated data cleaning, transformation, and refresh pipelines across Excel, SQL, and cloud sources.", s:"Power Query + ETL"},
-  {t:"Business Intelligence Consulting", d:"Reporting audits, metric governance, and BI roadmaps for SMEs, startups, and growing teams.", s:"BI Strategy + Governance"},
-  {t:"Custom SaaS & AI Systems", d:"FastAPI + React + AI powered systems for lead gen, social media automation, chatbots, and CRMs.", s:"FastAPI + React + Postgres"},
+  {
+    t: "Power BI Dashboard Development",
+    d: "Custom interactive Power BI reports and executive dashboards for sales, finance, HR, operations, and eCommerce. We design visually clear, data-driven reports that track revenue, profit margins, and operational efficiency in real time.",
+    s: "Power BI + DAX + SQL"
+  },
+  {
+    t: "SQL & Database Modeling",
+    d: "Relational schema design, SQL query optimization, data warehousing foundations, and analytical tables. We structure messy, scattered databases into clean, fast, and reliable single sources of truth for enterprise reporting.",
+    s: "SQL + Data Warehousing"
+  },
+  {
+    t: "DAX Measures & KPI Engineering",
+    d: "Dynamic KPIs, time-intelligence calculations, and performance-tuned DAX models. Our custom DAX engineering ensures your dashboards calculate complex metrics like YoY growth, retention, and forecasting without slowing down.",
+    s: "Power BI + DAX"
+  },
+  {
+    t: "Power Query & ETL Automation",
+    d: "Automated data cleaning, transformation, and refresh pipelines across Excel, SQL, and cloud sources. Eliminate manual spreadsheet updates and save your team hours of repetitive work every week with automated ETL workflows.",
+    s: "Power Query + ETL"
+  },
+  {
+    t: "Business Intelligence Consulting",
+    d: "Reporting audits, metric governance, and BI roadmaps for SMEs, startups, and growing teams. We help business owners identify which metrics actually matter and implement scalable analytics systems globally.",
+    s: "BI Strategy + Governance"
+  },
+  {
+    t: "Custom SaaS & AI Systems",
+    d: "FastAPI + React + AI powered systems for lead gen, social media automation, chatbots, and CRMs. We build modern, scalable web applications and custom AI tools tailored to automate your business operations.",
+    s: "FastAPI + React + Postgres"
+  },
 ]
 
 const LIVE_PROJECTS = [
-  { title: "Gulf Outreach Hub", desc: "Automated WhatsApp & Email CRM system for B2B outreach.", tags: ["FastAPI", "React", "WhatsApp API"], link: "https://github.com/affaf12" },
-  { title: "NextGen Lead Generator", desc: "AI-powered Google Maps scraper + website analyzer to find B2B clients.", tags: ["Python", "Playwright", "AI"], link: "https://github.com/affaf12" },
-  { title: "ATS Resume Scorer", desc: "AI tool that scores resumes against job descriptions instantly.", tags: ["NLP", "Streamlit", "Python"], link: "https://github.com/affaf12" }
+  { title: "Gulf Outreach Hub", desc: "Automated WhatsApp & Email CRM system for B2B outreach and client management.", tags: ["FastAPI", "React", "WhatsApp API"], link: "https://github.com/affaf12" },
+  { title: "NextGen Lead Generator", desc: "AI-powered Google Maps scraper + website analyzer to find and qualify B2B clients automatically.", tags: ["Python", "Playwright", "AI"], link: "https://github.com/affaf12" },
+  { title: "ATS Resume Scorer", desc: "AI tool that scores resumes against job descriptions instantly using keyword and cosine similarity.", tags: ["NLP", "Streamlit", "Python"], link: "https://github.com/affaf12" }
 ]
 
 const PROCESS = [
-  { n: "01", t: "Submit Your Problem", d: "Fill in the form or chat with the AI Assistant - no need to schedule a call." },
-  { n: "02", t: "Instant AI Estimate", d: "Get the stack, timeline and price instantly - no waiting." },
-  { n: "03", t: "Built by the Founder", d: "The person who gives you the estimate also builds it - no hand-offs." },
-  { n: "04", t: "Delivered & Supported", d: "You get a working system with the source code, plus support after delivery." },
+  { n: "01", t: "Submit Your Problem", d: "Fill in the form or chat with the AI Assistant - no need to schedule a long sales call." },
+  { n: "02", t: "Instant AI Estimate", d: "Get the recommended tech stack, project timeline, and transparent price instantly." },
+  { n: "03", t: "Built by the Founder", d: "The person who analyzes your estimate also writes the code - zero middle-men or hand-offs." },
+  { n: "04", t: "Delivered & Supported", d: "You receive a fully working system with full source code ownership, plus post-delivery support." },
 ]
 
 const WHY_US = [
-  { t: "Direct founder access", d: "No account managers, no middle-men - the person who estimates is the one who writes the code." },
-  { t: "Real, verifiable work", d: "Every project is public on GitHub - you can see the actual repos, not just claims." },
-  { t: "Fast turnaround", d: "Small projects ship in days, not weeks." },
-  { t: "Full-stack delivery", d: "From the dashboard to the backend and deployment - all from one place." },
+  { t: "Direct founder access", d: "No account managers or middle-men - the person who estimates your project is the one who writes the code and builds your dashboard." },
+  { t: "Real, verifiable work", d: "Every project is public on GitHub - you can inspect the actual repositories, code quality, and live demos rather than just reading claims." },
+  { t: "Fast turnaround", d: "Small projects ship in days, not months. We focus on rapid prototyping, automated workflows, and immediate business value." },
+  { t: "Full-stack delivery", d: "From the front-end dashboard to the SQL backend, ETL pipeline, and cloud deployment - everything is delivered from one place." },
 ]
 
 const FAQS = [
-  { q: "How long does it take to deliver a project?", a: "Small projects (a dashboard, chatbot or automation script) are usually delivered in 2-5 days. For larger or custom SaaS projects, the AI Estimator gives you a timeline right away when you submit your problem." },
-  { q: "How is pricing decided?", a: "Every project is different, so there are no fixed packages. Fill in the Submit Your Problem form or chat with the AI Assistant - both give you an instant estimate based on the scope." },
-  { q: "Do I get the source code, or is it only a hosted service?", a: "You get the full source code and it's yours. No vendor lock-in." },
-  { q: "Can I have my existing dashboards or systems modified?", a: "Absolutely - improving or fixing existing Power BI dashboards, scripts or systems is a common request. Just describe it in Submit Your Problem." },
-  { q: "Is support included after delivery?", a: "Yes - bug fixes and small tweaks are covered after delivery. Larger changes count as new scope." },
-  { q: "Where is NextGen Analytics located?", a: "Our office is at L914 Shah Latif Town, Sector 20 B, Karachi 74000, Pakistan. You can call or WhatsApp us at +92 304 2365964. We serve clients in Karachi, across Pakistan, and worldwide." },
+  { q: "How long does it take to deliver a project?", a: "Small projects such as a Power BI dashboard, chatbot, or automation script are usually delivered in 2-5 days. For larger or custom SaaS projects, the AI Estimator gives you a realistic timeline right away when you submit your problem." },
+  { q: "How is pricing decided?", a: "Every project is different, so there are no fixed one-size-fits-all packages. Fill in the Submit Your Problem form or chat with the AI Assistant - both provide an instant estimate based on your data complexity and scope." },
+  { q: "Do I get the source code, or is it only a hosted service?", a: "You get the full source code and full ownership. There is no vendor lock-in, so your internal team can maintain or extend the system anytime." },
+  { q: "Can I have my existing dashboards or systems modified?", a: "Absolutely. Improving, fixing, or optimizing existing Power BI dashboards, slow SQL queries, broken DAX measures, or legacy scripts is a very common request. Just describe the issue in Submit Your Problem." },
+  { q: "Is support included after delivery?", a: "Yes, bug fixes and small tweaks are covered after delivery to ensure smooth operation. Larger feature additions or new modules can be quoted as new scope." },
+  { q: "Where is NextGen Analytics located and who do you serve?", a: "Our office is at L914 Shah Latif Town, Sector 20 B, Karachi 74000, Pakistan. You can call or WhatsApp us at +92 304 2365964. We serve SMEs, startups, and growing businesses in Karachi, across Pakistan, the Gulf region, and worldwide." },
 ]
 
 function SectionHeading({ eyebrow, title, subtitle }){
@@ -61,7 +85,8 @@ export default function Landing(){
           <div>
             <div className="inline-flex px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs mb-6">Power BI • SQL • DAX • AI Automation • Karachi & Worldwide</div>
             <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">We turn messy data into profit-driving dashboards and AI systems</h1>
-            <p className="text-slate-400 text-xl max-w-xl mb-10">NextGen Analytics builds custom Power BI dashboards, SQL models, DAX KPIs, and AI automation for SMEs, startups, and growing teams. Led by Muhammad Affaf in Karachi.</p>
+            <p className="text-slate-400 text-xl max-w-xl mb-6">NextGen Analytics builds custom Power BI dashboards, SQL models, DAX KPIs, and AI automation for SMEs, startups, and growing teams worldwide. Led by Muhammad Affaf in Karachi, Pakistan.</p>
+            <p className="text-slate-400 text-base max-w-xl mb-10">Stop relying on slow, outdated Excel spreadsheets and disconnected reports. We transform raw business data into interactive business intelligence systems that expose hidden costs, track key performance indicators, and automate repetitive workflows so you can make faster, smarter decisions.</p>
             <div className="flex flex-wrap gap-4">
               <a href="/portal" className="px-8 py-4 bg-indigo-600 rounded-xl font-bold">Submit Your Problem →</a>
               <a href="#projects" className="px-8 py-4 bg-slate-800 rounded-xl border border-slate-700">View Our Work</a>
@@ -80,7 +105,7 @@ export default function Landing(){
       {/* Services */}
       <div className="max-w-6xl mx-auto px-10 py-20">
         <SectionReveal>
-          <SectionHeading eyebrow="Services" title="What we build" subtitle="Power BI, SQL, DAX, and AI systems built to solve real business problems." />
+          <SectionHeading eyebrow="Services" title="What we build" subtitle="End-to-end Power BI, SQL, DAX, and AI systems engineered to solve real business problems for global clients." />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map(c=>(
               <div key={c.t} className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
@@ -97,7 +122,7 @@ export default function Landing(){
       <div id="projects" className="border-t border-slate-800 bg-slate-900/30">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
-            <SectionHeading eyebrow="Live Projects" title="We don't just talk, we build." subtitle="Here are some real, working systems we have built and deployed." />
+            <SectionHeading eyebrow="Live Projects" title="We don't just talk, we build." subtitle="Here are some real, working systems we have built, deployed, and open-sourced." />
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {LIVE_PROJECTS.map(p => (
                 <div key={p.title} className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
@@ -120,7 +145,7 @@ export default function Landing(){
       <div className="border-t border-slate-800 bg-slate-900/30">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
-            <SectionHeading eyebrow="Process" title="How it works" subtitle="Four steps, no sales calls required to get started." />
+            <SectionHeading eyebrow="Process" title="How it works" subtitle="Four transparent steps, no sales calls required to get started." />
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {PROCESS.map(p=>(
                 <div key={p.n} className="p-6 rounded-2xl bg-slate-900 border border-slate-800">
@@ -137,7 +162,7 @@ export default function Landing(){
       {/* Why us */}
       <div className="max-w-6xl mx-auto px-10 py-20">
         <SectionReveal>
-          <SectionHeading eyebrow="Why Us" title="Why work with us" subtitle="No agency theatre - just what actually matters when you're picking who builds this." />
+          <SectionHeading eyebrow="Why Us" title="Why work with NextGen Analytics" subtitle="No agency theatre - just engineering quality, transparent pricing, and real accountability." />
           <div className="grid md:grid-cols-2 gap-6">
             {WHY_US.map(w=>(
               <div key={w.t} className="p-6 rounded-2xl bg-slate-900 border border-slate-800">
@@ -153,17 +178,20 @@ export default function Landing(){
       <div className="border-t border-slate-800 bg-slate-900/30">
         <div className="max-w-3xl mx-auto px-10 py-20">
           <SectionReveal>
-            <SectionHeading eyebrow="FAQ" title="Frequently asked questions" />
+            <SectionHeading eyebrow="FAQ" title="Frequently asked questions" subtitle="Everything you need to know about working with NextGen Analytics." />
             <FAQAccordion items={FAQS} />
           </SectionReveal>
         </div>
       </div>
 
-      {/* 🗺️ Location / Map Section (REAL OFFICIAL GOOGLE MAPS EMBED) */}
+      {/* Location / Map Section */}
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
-            <SectionHeading eyebrow="Visit Us" title="NextGen Analytics — Karachi Office" subtitle="Based in Shah Latif Town, Karachi. Serving clients across Pakistan and worldwide." />
+            <SectionHeading eyebrow="Visit Us" title="NextGen Analytics — Karachi Office" subtitle="Based in Shah Latif Town, Karachi. Serving clients across Pakistan, the Middle East, and worldwide." />
+            <p className="text-slate-400 text-sm mb-6 max-w-3xl">
+              Whether you are a small business in Karachi looking to automate manual reporting, a startup in Dubai needing investor-ready KPI dashboards, or a global eCommerce brand struggling with fragmented SQL data, our remote-first consulting workflow delivers seamless results across time zones.
+            </p>
             <div className="overflow-hidden rounded-2xl border border-slate-800 shadow-xl">
               <iframe
                 title="NextGen Analytics - Shah Latif Town, Karachi"
@@ -195,7 +223,7 @@ export default function Landing(){
       <div className="max-w-6xl mx-auto px-10 py-20">
         <SectionReveal className="p-10 md:p-16 rounded-3xl bg-indigo-600/10 border border-indigo-500/20 text-center">
           <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Have a problem worth solving?</h2>
-          <p className="text-slate-400 mb-8 max-w-xl mx-auto">Tell us what's broken or missing - we'll tell you exactly how we'd fix it, for free, in minutes.</p>
+          <p className="text-slate-400 mb-8 max-w-xl mx-auto">Tell us what's broken or missing in your data workflow - we'll tell you exactly how we'd fix it, for free, in minutes.</p>
           <a href="/portal" className="inline-block px-8 py-4 bg-indigo-600 rounded-xl font-bold">Submit Your Problem →</a>
         </SectionReveal>
       </div>
