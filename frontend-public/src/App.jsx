@@ -24,7 +24,11 @@ function PublicNav(){
   return (
     <nav className="sticky top-0 z-40 bg-slate-900/90 backdrop-blur border-b border-slate-800">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <Link to="/" className="font-display font-bold text-lg text-white" onClick={()=>setMenuOpen(false)}>NextGen OS <span className="text-indigo-400">AI</span></Link>
+        
+        {/* LOGO UPDATED: NextGen OS AI -> NextGen Analytics */}
+        <Link to="/" className="font-display font-bold text-lg text-white" onClick={()=>setMenuOpen(false)}>
+          NextGen <span className="text-indigo-400">Analytics</span>
+        </Link>
 
         <div className="hidden md:flex items-center gap-6 text-sm">
           {NAV_LINKS.map(l => <Link key={l.to} to={l.to} className={isActive(l.to)}>{l.label}</Link>)}
