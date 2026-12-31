@@ -8,8 +8,15 @@ import AboutUs from './pages/AboutUs.jsx'
 import ContactUs from './pages/ContactUs.jsx'
 import ChatWidget from './components/ChatWidget.jsx'
 
+// Naye Service Pages (Inko hum neeche banayenge)
+import ServicesOverview from './pages/ServicesOverview.jsx'
+import ServicePowerBI from './pages/ServicePowerBI.jsx'
+import ServiceAIAutomation from './pages/ServiceAIAutomation.jsx'
+import ServiceLeadGeneration from './pages/ServiceLeadGeneration.jsx'
+
 const NAV_LINKS = [
   { to: '/', label: 'Home' },
+  { to: '/services', label: 'Services' },
   { to: '/projects', label: 'Projects' },
   { to: '/about', label: 'About' },
   { to: '/ai', label: 'AI Assistant' },
@@ -25,7 +32,7 @@ function PublicNav(){
     <nav className="sticky top-0 z-40 bg-slate-900/90 backdrop-blur border-b border-slate-800">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         
-        {/* LOGO UPDATED: NextGen OS AI -> NextGen Analytics */}
+        {/* LOGO: NextGen Analytics */}
         <Link to="/" className="font-display font-bold text-lg text-white" onClick={()=>setMenuOpen(false)}>
           NextGen <span className="text-indigo-400">Analytics</span>
         </Link>
@@ -54,8 +61,9 @@ function Footer(){
   return (
     <footer className="border-t border-slate-800 mt-10">
       <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
-        <p>© {new Date().getFullYear()} NextGen Analytics — Muhammad Affaf</p>
+        <p>© {new Date().getFullYear()} NextGen Analytics | Muhammad Affaf</p>
         <div className="flex gap-6">
+          <Link to="/services" className="hover:text-white">Services</Link>
           <Link to="/about" className="hover:text-white">About</Link>
           <Link to="/contact" className="hover:text-white">Contact</Link>
           <a href="https://github.com/affaf12" target="_blank" rel="noreferrer" className="hover:text-white">GitHub</a>
@@ -75,17 +83,18 @@ export default function App(){
           <Routes>
             <Route path="/" element={<Landing/>} />
             <Route path="/projects" element={<Portfolio/>} />
-            {/* /portfolio bhi same page dikhaye taake purane URL 404 na dein */}
             <Route path="/portfolio" element={<Portfolio/>} />
             <Route path="/about" element={<AboutUs/>} />
             <Route path="/contact" element={<ContactUs/>} />
             <Route path="/portal" element={<ClientPortal/>} />
             <Route path="/ai" element={<AIAssistant/>} />
-            {/* Services routes — filhaal Portfolio ya Landing par bhej rahe hain taake 404 na aaye */}
-            <Route path="/services/ai-automation" element={<Portfolio/>} />
-            <Route path="/services/lead-generation" element={<Portfolio/>} />
-            <Route path="/services/power-bi" element={<Portfolio/>} />
-            {/* Koi bhi galat URL ho toh homepage par bhej dein (404 se bachne ke liye) */}
+            
+            {/* SERVICES ROUTES (Ab alag pages hain, Portfolio nahi) */}
+            <Route path="/services" element={<ServicesOverview/>} />
+            <Route path="/services/ai-automation" element={<ServiceAIAutomation/>} />
+            <Route path="/services/lead-generation" element={<ServiceLeadGeneration/>} />
+            <Route path="/services/power-bi" element={<ServicePowerBI/>} />
+            
             <Route path="*" element={<Landing/>} />
           </Routes>
         </div>
