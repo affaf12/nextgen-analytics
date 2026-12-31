@@ -85,9 +85,9 @@ export default function Landing(){
           <div>
             <div className="inline-flex px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs mb-6">Power BI • SQL • DAX • AI Automation • Karachi & Worldwide</div>
             
-            {/* 1. H1 UPDATED WITH MAIN KEYWORD */}
+            {/* 1. H1 UPDATED WITH MAIN KEYWORD (Dash removed) */}
             <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">
-              NextGen Analytics - Power BI Dashboards for Timely Insights
+              NextGen Analytics: Power BI Dashboards for Timely Insights
             </h1>
             
             <p className="text-slate-400 text-xl max-w-xl mb-6">NextGen Analytics builds custom Power BI dashboards, SQL models, DAX KPIs, and AI automation for SMEs, startups, and growing teams worldwide. Led by Muhammad Affaf in Karachi, Pakistan.</p>
@@ -209,11 +209,11 @@ export default function Landing(){
         </div>
       </div>
 
-      {/* Location / Map Section */}
+      {/* Location / Map Section (Dash Removed) */}
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
-            <SectionHeading eyebrow="Visit Us" title="NextGen Analytics — Karachi Office" subtitle="Based in Shah Latif Town, Karachi. Serving clients across Pakistan, the Middle East, and worldwide." />
+            <SectionHeading eyebrow="Visit Us" title="NextGen Analytics | Karachi Office" subtitle="Based in Shah Latif Town, Karachi. Serving clients across Pakistan, the Middle East, and worldwide." />
             <p className="text-slate-400 text-sm mb-6 max-w-3xl">
               Whether you are a small business in Karachi looking to automate manual reporting, a startup in Dubai needing investor-ready KPI dashboards, or a global eCommerce brand struggling with fragmented SQL data, our remote-first consulting workflow delivers seamless results across time zones.
             </p>
