@@ -4,7 +4,7 @@ import SectionReveal from '../components/SectionReveal.jsx'
 import FAQAccordion from '../components/FAQAccordion.jsx'
 const Hero3D = lazy(() => import('../components/Hero3D.jsx'))
 
-const SERVICES = [
+const SERVICES_POWER_BI = [
   {
     t: "Power BI Dashboard Development",
     d: "Custom interactive Power BI reports and executive dashboards for sales, finance, HR, operations, and eCommerce. We design visually clear, data-driven reports that track revenue, profit margins, and operational efficiency in real time.",
@@ -30,6 +30,9 @@ const SERVICES = [
     d: "Reporting audits, metric governance, and BI roadmaps for SMEs, startups, and growing teams. We help business owners identify which metrics actually matter and implement scalable analytics systems globally.",
     s: "BI Strategy + Governance"
   },
+]
+
+const SERVICES_AI = [
   {
     t: "Custom SaaS & AI Systems",
     d: "FastAPI + React + AI powered systems for lead gen, social media automation, chatbots, and CRMs. We build modern, scalable web applications and custom AI tools tailored to automate your business operations.",
@@ -38,9 +41,27 @@ const SERVICES = [
 ]
 
 const LIVE_PROJECTS = [
-  { title: "Gulf Outreach Hub", desc: "Automated WhatsApp & Email CRM system for B2B outreach and client management.", tags: ["FastAPI", "React", "WhatsApp API"], link: "https://github.com/affaf12" },
-  { title: "NextGen Lead Generator", desc: "AI-powered Google Maps scraper + website analyzer to find and qualify B2B clients automatically.", tags: ["Python", "Playwright", "AI"], link: "https://github.com/affaf12" },
-  { title: "ATS Resume Scorer", desc: "AI tool that scores resumes against job descriptions instantly using keyword and cosine similarity.", tags: ["NLP", "Streamlit", "Python"], link: "https://github.com/affaf12" }
+  { 
+    title: "Gulf Outreach Hub", 
+    desc: "Automated WhatsApp & Email CRM system for B2B outreach and client management.", 
+    tags: ["FastAPI", "React", "WhatsApp API"], 
+    repo: "https://github.com/affaf12",
+    demo: null 
+  },
+  { 
+    title: "NextGen Lead Generator", 
+    desc: "AI-powered Google Maps scraper + website analyzer to find and qualify B2B clients automatically.", 
+    tags: ["Python", "Playwright", "AI"], 
+    repo: "https://github.com/affaf12",
+    demo: null 
+  },
+  { 
+    title: "ATS Resume Scorer", 
+    desc: "AI tool that scores resumes against job descriptions instantly using keyword and cosine similarity.", 
+    tags: ["NLP", "Streamlit", "Python"], 
+    repo: "https://github.com/affaf12",
+    demo: null 
+  }
 ]
 
 const PROCESS = [
@@ -85,7 +106,6 @@ export default function Landing(){
           <div>
             <div className="inline-flex px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs mb-6">Power BI • SQL • DAX • AI Automation • Karachi & Worldwide</div>
             
-            {/* 1. H1 UPDATED WITH MAIN KEYWORD (Dash removed) */}
             <h1 className="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">
               NextGen Analytics: Power BI Dashboards for Timely Insights
             </h1>
@@ -107,7 +127,7 @@ export default function Landing(){
 
       <TechMarquee />
 
-      {/* 2. NEW ABOUT SECTION FOR SEMRUSH KEYWORDS */}
+      {/* About NextGen Analytics */}
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-10 py-16">
           <SectionReveal>
@@ -127,12 +147,12 @@ export default function Landing(){
         </div>
       </div>
 
-      {/* Services */}
-      <div className="max-w-6xl mx-auto px-10 py-20">
+      {/* Services - Pillar 1: Power BI & Data Analytics */}
+      <div className="max-w-6xl mx-auto px-10 pt-20 pb-10">
         <SectionReveal>
-          <SectionHeading eyebrow="Services" title="What we build" subtitle="End-to-end Power BI, SQL, DAX, and AI systems engineered to solve real business problems for global clients." />
+          <SectionHeading eyebrow="Core Services" title="Power BI & Data Analytics" subtitle="Dashboards, SQL modeling, DAX engineering, and ETL automation for data-driven businesses." />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {SERVICES.map(c=>(
+            {SERVICES_POWER_BI.map(c=>(
               <div key={c.t} className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
                 <div className="text-xs text-indigo-400 mb-2">{c.s}</div>
                 <h3 className="font-bold text-lg mb-2">{c.t}</h3>
@@ -143,7 +163,34 @@ export default function Landing(){
         </SectionReveal>
       </div>
 
-      {/* Live Projects */}
+      {/* Services - Pillar 2: AI Automation & SaaS */}
+      <div className="max-w-6xl mx-auto px-10 pt-10 pb-20">
+        <SectionReveal>
+          <SectionHeading eyebrow="AI & Automation" title="Custom AI Systems & SaaS" subtitle="Automation, chatbots, and custom tools for lead gen and business operations." />
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {SERVICES_AI.map(c=>(
+              <div key={c.t} className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
+                <div className="text-xs text-indigo-400 mb-2">{c.s}</div>
+                <h3 className="font-bold text-lg mb-2">{c.t}</h3>
+                <p className="text-slate-400 text-sm">{c.d}</p>
+              </div>
+            ))}
+            {/* Add small cards for CRM/ERP/WhatsApp under AI pillar */}
+            <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
+              <div className="text-xs text-indigo-400 mb-2">WhatsApp API</div>
+              <h3 className="font-bold text-lg mb-2">CRM & Outreach Automation</h3>
+              <p className="text-slate-400 text-sm">Automated WhatsApp, Email, and CRM workflows for B2B outreach and client management.</p>
+            </div>
+            <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
+              <div className="text-xs text-indigo-400 mb-2">Python + AI</div>
+              <h3 className="font-bold text-lg mb-2">B2B Lead Generation</h3>
+              <p className="text-slate-400 text-sm">AI scraping from Google Maps, LinkedIn, and directories with automated qualification.</p>
+            </div>
+          </div>
+        </SectionReveal>
+      </div>
+
+      {/* Live Projects (with direct Repo/Demo links) */}
       <div id="projects" className="border-t border-slate-800 bg-slate-900/30">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
@@ -158,7 +205,12 @@ export default function Landing(){
                       <span key={tag} className="text-xs px-2 py-1 bg-indigo-500/10 text-indigo-300 rounded-md">{tag}</span>
                     ))}
                   </div>
-                  <a href={p.link} target="_blank" rel="noopener noreferrer" className="text-sm text-indigo-400 hover:text-indigo-300 font-semibold">View Project →</a>
+                  <div className="flex gap-4">
+                    <a href={p.repo} target="_blank" rel="noopener noreferrer" className="text-sm text-indigo-400 hover:text-indigo-300 font-semibold">GitHub Repo →</a>
+                    {p.demo && (
+                      <a href={p.demo} target="_blank" rel="noopener noreferrer" className="text-sm text-indigo-400 hover:text-indigo-300 font-semibold">Live Demo →</a>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
@@ -184,7 +236,7 @@ export default function Landing(){
         </div>
       </div>
 
-      {/* Why us */}
+      {/* Why us (with GitHub proof link) */}
       <div className="max-w-6xl mx-auto px-10 py-20">
         <SectionReveal>
           <SectionHeading eyebrow="Why Us" title="Why work with NextGen Analytics" subtitle="No agency theatre - just engineering quality, transparent pricing, and real accountability." />
@@ -195,6 +247,11 @@ export default function Landing(){
                 <p className="text-slate-400 text-sm">{w.d}</p>
               </div>
             ))}
+          </div>
+          <div className="mt-6 text-center">
+            <a href="https://github.com/affaf12" target="_blank" rel="noopener noreferrer" className="text-sm text-indigo-400 hover:text-indigo-300 font-semibold underline">
+              Verify our work on GitHub →
+            </a>
           </div>
         </SectionReveal>
       </div>
@@ -209,7 +266,7 @@ export default function Landing(){
         </div>
       </div>
 
-      {/* Location / Map Section (Dash Removed) */}
+      {/* Location / Map */}
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-10 py-20">
           <SectionReveal>
