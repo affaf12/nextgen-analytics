@@ -71,10 +71,18 @@ export default function App(){
           <Routes>
             <Route path="/" element={<Landing/>} />
             <Route path="/projects" element={<Portfolio/>} />
+            {/* /portfolio bhi same page dikhaye taake purane URL 404 na dein */}
+            <Route path="/portfolio" element={<Portfolio/>} />
             <Route path="/about" element={<AboutUs/>} />
             <Route path="/contact" element={<ContactUs/>} />
             <Route path="/portal" element={<ClientPortal/>} />
             <Route path="/ai" element={<AIAssistant/>} />
+            {/* Services routes — filhaal Portfolio ya Landing par bhej rahe hain taake 404 na aaye */}
+            <Route path="/services/ai-automation" element={<Portfolio/>} />
+            <Route path="/services/lead-generation" element={<Portfolio/>} />
+            <Route path="/services/power-bi" element={<Portfolio/>} />
+            {/* Koi bhi galat URL ho toh homepage par bhej dein (404 se bachne ke liye) */}
+            <Route path="*" element={<Landing/>} />
           </Routes>
         </div>
         <Footer/>
