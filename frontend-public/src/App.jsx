@@ -8,11 +8,8 @@ import AboutUs from './pages/AboutUs.jsx'
 import ContactUs from './pages/ContactUs.jsx'
 import ChatWidget from './components/ChatWidget.jsx'
 
-// Naye Service Pages (Inko hum neeche banayenge)
-import ServicesOverview from './pages/ServicesOverview.jsx'
-import ServicePowerBI from './pages/ServicePowerBI.jsx'
-import ServiceAIAutomation from './pages/ServiceAIAutomation.jsx'
-import ServiceLeadGeneration from './pages/ServiceLeadGeneration.jsx'
+// Single Service Page (Sab services ek hi page par)
+import Services from './pages/Services.jsx'
 
 const NAV_LINKS = [
   { to: '/', label: 'Home' },
@@ -32,7 +29,6 @@ function PublicNav(){
     <nav className="sticky top-0 z-40 bg-slate-900/90 backdrop-blur border-b border-slate-800">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         
-        {/* LOGO: NextGen Analytics */}
         <Link to="/" className="font-display font-bold text-lg text-white" onClick={()=>setMenuOpen(false)}>
           NextGen <span className="text-indigo-400">Analytics</span>
         </Link>
@@ -89,11 +85,11 @@ export default function App(){
             <Route path="/portal" element={<ClientPortal/>} />
             <Route path="/ai" element={<AIAssistant/>} />
             
-            {/* SERVICES ROUTES (Ab alag pages hain, Portfolio nahi) */}
-            <Route path="/services" element={<ServicesOverview/>} />
-            <Route path="/services/ai-automation" element={<ServiceAIAutomation/>} />
-            <Route path="/services/lead-generation" element={<ServiceLeadGeneration/>} />
-            <Route path="/services/power-bi" element={<ServicePowerBI/>} />
+            {/* SERVICES ROUTES — Sab ek hi Services page par jayenge */}
+            <Route path="/services" element={<Services/>} />
+            <Route path="/services/ai-automation" element={<Services/>} />
+            <Route path="/services/lead-generation" element={<Services/>} />
+            <Route path="/services/power-bi" element={<Services/>} />
             
             <Route path="*" element={<Landing/>} />
           </Routes>
