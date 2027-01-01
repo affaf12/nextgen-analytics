@@ -66,6 +66,21 @@ function Footer(){
           <a href="https://www.linkedin.com/in/muhammadaffaf/" target="_blank" rel="noreferrer" className="hover:text-white">LinkedIn</a>
         </div>
       </div>
+      
+      {/* FAZIER BADGE — Centered below footer links */}
+      <div className="max-w-6xl mx-auto px-6 pb-8 flex justify-center">
+        <a 
+          href="https://fazier.com/launches/nextgen-analytics-delta.vercel.app" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          <img 
+            src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=dark" 
+            width="250" 
+            alt="Featured on Fazier" 
+          />
+        </a>
+      </div>
     </footer>
   )
 }
