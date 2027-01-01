@@ -147,6 +147,30 @@ export default function Landing(){
         </div>
       </div>
 
+      {/* NEW: Analytics Consultant Section (High-Intent Keywords) */}
+      <div className="border-t border-slate-800 bg-slate-900/20">
+        <div className="max-w-6xl mx-auto px-10 py-16">
+          <SectionReveal>
+            <SectionHeading 
+              eyebrow="Consulting" 
+              title="Looking for an Analytics Consultant?" 
+              subtitle="NextGen Analytics provides dedicated business intelligence and data analytics consulting for SMEs, startups, and growing teams in Karachi and worldwide." 
+            />
+            <div className="space-y-4 text-slate-300 text-base leading-relaxed max-w-4xl">
+              <p>
+                If your business is drowning in spreadsheets, disconnected reports, or unreliable data, an experienced <strong>analytics consultant</strong> can help you turn that chaos into clear, actionable dashboards. At NextGen Analytics, we work directly with business owners and operations managers to identify the metrics that actually matter.
+              </p>
+              <p>
+                Our consulting engagements cover Power BI dashboard development, SQL database modeling, DAX KPI engineering, and Power Query ETL automation. Whether you need a one-time dashboard build or ongoing <strong>business intelligence consulting</strong>, we deliver simple reports that your team can understand in 2 minutes and use to make daily decisions.
+              </p>
+              <p>
+                Based in Karachi, Pakistan, we serve clients across Pakistan, the Gulf region, and worldwide. If you are searching for a reliable <strong>Power BI consultant</strong> or <strong>data analytics consultant</strong> who actually builds the solution instead of handing it off to junior staff, you are in the right place.
+              </p>
+            </div>
+          </SectionReveal>
+        </div>
+      </div>
+
       {/* Services - Pillar 1: Power BI & Data Analytics */}
       <div className="max-w-6xl mx-auto px-10 pt-20 pb-10">
         <SectionReveal>
@@ -175,7 +199,6 @@ export default function Landing(){
                 <p className="text-slate-400 text-sm">{c.d}</p>
               </div>
             ))}
-            {/* Add small cards for CRM/ERP/WhatsApp under AI pillar */}
             <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-colors">
               <div className="text-xs text-indigo-400 mb-2">WhatsApp API</div>
               <h3 className="font-bold text-lg mb-2">CRM & Outreach Automation</h3>
